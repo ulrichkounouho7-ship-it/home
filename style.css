@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--light-green);
+    color: #333;
+}
+
+/* Header */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 50px;
+    margin: 20px 5%;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--primary-green);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+}
+
+.btn-get {
+    background-color: var(--primary-green);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    height: 85vh;
+    background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2))
+    background-position: center;
+    border-radius: 60px;
+    margin: 0 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    color: white;
+    text-align: center;
+}
+
+.uno-content h1 {
+    font-size: 4rem;
+    max-width: 800px;
+    margin-bottom: 20px;
+}
+
+.btn-main {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid white;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    backdrop-filter: blur(5px);
+    cursor: pointer;
+}
+
+/* Search Box */
+.search-box {
+    position: absolute;
+    bottom: -40px;
+    background: #c3d9b1; /* Vert clair du design */
+    padding: 15px;
+    border-radius: 100px;
+    display: flex;
+    width: 80%;
+    max-width: 900px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.search-inputs {
+    flex: 1;
+    display: flex;
+    background: white;
+    border-radius: 100px;
+    padding: 5px 20px;
+    align-items: center;
+}
+
+.search-inputs input {
+    border: none;
+    padding: 10px;
+    width: 45%;
+    outline: none;
+}
+
+.btn-search {
+    background: var(--dark-green);
+    color: white;
+    border: none;
+    padding: 0 40px;
+    border-radius: 100px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+/* Welcome Section */
+.welcome {
+    padding: 120px 10% 60px;
+}
+
+.welcome-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.main-img {
+    width: 100%;
+    border-radius: var(--border-radius);
+    border: 10px solid white;
+}
+
+/* Cards Section */
+.listings {
+    padding: 60px 8%;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    border-radius: 30px;
+    padding: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.card-body {
+    padding: 20px;
+    text-align: center;
+}
+
+.btn-card {
+    background: var(--primary-green);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin-top: 15px;
+}
